@@ -1,0 +1,422 @@
+-- ============================================================================
+-- VITGETJOB — Curated Seed Opportunities (Internships, Full-Time, Freelance, Hackathons)
+-- ============================================================================
+-- Run this after 001_initial_schema.sql in your Supabase SQL Editor.
+
+insert into public.opportunities (
+  title,
+  company,
+  company_website,
+  type,
+  work_mode,
+  location,
+  compensation_label,
+  compensation_min,
+  compensation_max,
+  currency,
+  duration_label,
+  deadline,
+  description,
+  responsibilities,
+  requirements,
+  perks,
+  eligibility,
+  skills_required,
+  apply_url,
+  is_featured,
+  is_active,
+  ai_experience_level,
+  ai_keywords
+)
+values
+(
+  'Software Engineering Intern (Platform)',
+  'Razorpay',
+  'https://razorpay.com',
+  'internship',
+  'hybrid',
+  'Bengaluru, India',
+  '₹55,000 / month',
+  55000,
+  55000,
+  'INR',
+  '6 months',
+  timezone('utc', now()) + interval '18 days',
+  'Join the core checkout and developer infrastructure team to build low-latency APIs, observability tooling, and merchant dashboards used across millions of daily transactions.',
+  array[
+    'Design and ship REST and internal RPC services in Go and TypeScript',
+    'Write automated integration tests and monitor production latency metrics',
+    'Collaborate with product designers on developer onboarding workflows',
+    'Participate in weekly architecture reviews and post-mortems'
+  ],
+  array[
+    'Strong grasp of data structures, algorithms, and relational databases',
+    'Familiarity with TypeScript, React, or Go/Node.js backend services',
+    'Available for a 6-month full-time internship starting next semester'
+  ],
+  array['Pre-placement offer track', 'Relocation stipend', 'Engineering mentorship'],
+  'B.Tech / M.Tech students graduating in 2027 or 2028',
+  array['TypeScript', 'React', 'Go', 'PostgreSQL', 'REST APIs'],
+  'https://razorpay.com/jobs',
+  true,
+  true,
+  'entry',
+  array['fintech', 'payments', 'backend', 'frontend']
+),
+(
+  'Product Design Intern',
+  'Linearity Studio',
+  'https://linearity.io',
+  'internship',
+  'remote',
+  'Remote (Global)',
+  '₹40,000 / month',
+  40000,
+  40000,
+  'INR',
+  '3 months',
+  timezone('utc', now()) + interval '12 days',
+  'Work directly with staff designers to refine design systems, interaction prototypes, and responsive marketing surfaces for our cross-platform creative suite.',
+  array[
+    'Translate product specs into clean wireframes and interactive Figma prototypes',
+    'Audit and extend accessible component primitives across web and macOS',
+    'Conduct lightweight usability sessions with student and indie creator cohorts'
+  ],
+  array[
+    'Portfolio demonstrating visual restraint, typography, and systems thinking',
+    'Proficiency in Figma auto-layout, variables, and interactive prototyping',
+    'Basic understanding of HTML, CSS, and React component handoff'
+  ],
+  array['Flexible working hours', 'Hardware stipend', 'Design critique sessions'],
+  'Open to all undergraduate and postgraduate design or CS students',
+  array['Figma', 'Design Systems', 'Prototyping', 'CSS', 'User Research'],
+  null,
+  true,
+  true,
+  'entry',
+  array['ui-ux', 'design', 'remote', 'saas']
+),
+(
+  'Frontend Engineer I',
+  'Postman',
+  'https://www.postman.com',
+  'full_time',
+  'hybrid',
+  'Bengaluru, India',
+  '₹18–24 LPA',
+  1800000,
+  2400000,
+  'INR',
+  'Full-time',
+  timezone('utc', now()) + interval '26 days',
+  'Help shape the browser-based API workspace used by over 35 million developers. You will focus on rendering performance, accessible editor patterns, and state reliability.',
+  array[
+    'Architect responsive, keyboard-first web interfaces in React and TypeScript',
+    'Profile bundle sizes and frame rates for large schema and collection trees',
+    'Partner closely with backend engineers on real-time sync protocols'
+  ],
+  array[
+    'Solid fundamentals in JavaScript, TypeScript, browser APIs, and CSS layout',
+    'Demonstrated projects or internship experience shipping React applications',
+    'Care for accessibility, automated testing, and maintainable code'
+  ],
+  array['Stock options', 'Comprehensive health cover', 'Learning budget'],
+  'Final-year students and recent graduates (2026 / 2027 batch)',
+  array['React', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Testing'],
+  'https://www.postman.com/company/careers',
+  true,
+  true,
+  'junior',
+  array['devtools', 'frontend', 'performance', 'web']
+),
+(
+  'VIT National Civic & Climate Hackathon 2027',
+  'VIT Innovation Council',
+  'https://vit.ac.in',
+  'hackathon',
+  'on_site',
+  'Vellore Campus, TN',
+  '₹3,50,000 Prize Pool',
+  350000,
+  350000,
+  'INR',
+  '36 hours',
+  timezone('utc', now()) + interval '9 days',
+  'A 36-hour engineering and design marathon focused on urban transit optimization, water stewardship, accessible healthcare triage, and campus sustainability.',
+  array[
+    'Form a team of 2–4 students across engineering, design, or sciences',
+    'Ship a deployed, interactive prototype within the 36-hour sprint window',
+    'Pitch live before faculty researchers, founders, and civic technologists'
+  ],
+  array[
+    'Valid university student ID from any recognized institution',
+    'All code and hardware prototypes must be started during the event window'
+  ],
+  array['Meals and overnight lounge', 'Cloud compute credits', 'Partner fast-track interviews'],
+  'All undergraduate and graduate students nationwide',
+  array['Full-Stack', 'Python', 'IoT', 'Data Science', 'UI/UX'],
+  null,
+  true,
+  true,
+  'all',
+  array['hackathon', 'climate', 'civic-tech', 'campus']
+),
+(
+  'Backend Engineer — Distributed Systems',
+  'Zerodha Tech',
+  'https://zerodha.tech',
+  'full_time',
+  'hybrid',
+  'Bengaluru, India',
+  '₹20–28 LPA',
+  2000000,
+  2800000,
+  'INR',
+  'Full-time',
+  timezone('utc', now()) + interval '32 days',
+  'Build resilient, simple, high-throughput financial infrastructure with a small engineering team that values clarity, open-source stewardship, and operational calm.',
+  array[
+    'Maintain and optimize PostgreSQL schemas and Go microservices',
+    'Contribute to internal data ingestion pipelines and real-time reporting',
+    'Automate infrastructure reliability checks on Linux servers'
+  ],
+  array[
+    'Strong computer science fundamentals and Linux comfort',
+    'Hands-on SQL fluency (indexing, query planning, transactions)',
+    'Track record of building personal or open-source software'
+  ],
+  array['FOSS contribution time', 'Annual wellness allowance', 'Small high-trust teams'],
+  'Final-year CS/IT/ECE students and early-career engineers',
+  array['Go', 'PostgreSQL', 'Linux', 'Docker', 'Distributed Systems'],
+  'https://zerodha.tech',
+  false,
+  true,
+  'junior',
+  array['fintech', 'systems', 'postgres', 'open-source']
+),
+(
+  'Freelance Next.js & Supabase Developer',
+  'Kanso Collective',
+  null,
+  'freelance',
+  'remote',
+  'Remote',
+  '₹45,000 Fixed',
+  45000,
+  45000,
+  'INR',
+  '4 weeks',
+  timezone('utc', now()) + interval '14 days',
+  'Build a clean member directory and event RSVP web portal for an independent architecture publication. Supabase Auth, Postgres tables, and image storage schema are finalized.',
+  array[
+    'Implement responsive directory grid, search, and member profile pages',
+    'Connect Supabase authentication and RLS-protected profile updates',
+    'Deliver clean documentation and deploy to production hosting'
+  ],
+  array[
+    'Prior experience shipping React or Next.js projects with Supabase',
+    'Ability to deliver milestone updates twice weekly',
+    'Sharp eye for minimalist editorial typography and spacing'
+  ],
+  array['Milestone payouts', 'Portfolio publication credit', 'Potential retainer'],
+  'Student freelancers and independent developers',
+  array['React', 'Next.js', 'Supabase', 'PostgreSQL', 'Tailwind CSS'],
+  null,
+  false,
+  true,
+  'intermediate',
+  array['freelance', 'supabase', 'editorial', 'contract']
+),
+(
+  'Machine Learning Research Intern',
+  'Sarvam AI',
+  'https://www.sarvam.ai',
+  'internship',
+  'on_site',
+  'Bengaluru, India',
+  '₹60,000 / month',
+  60000,
+  60000,
+  'INR',
+  '4–6 months',
+  timezone('utc', now()) + interval '21 days',
+  'Collaborate with applied researchers on speech evaluation benchmarks, multilingual dataset curation, and efficient fine-tuning pipelines for Indian languages.',
+  array[
+    'Run reproducible experiments and maintain evaluation harnesses in PyTorch',
+    'Curate and clean multilingual audio and text corpora',
+    'Document failure analyses and latency trade-offs clearly'
+  ],
+  array[
+    'Solid foundation in Python, PyTorch, linear algebra, and probability',
+    'Previous coursework, lab work, or Kaggle/GitHub ML projects'
+  ],
+  array['Compute cluster access', 'Publication support', 'Mentorship from research leads'],
+  '3rd/4th year B.Tech or M.Tech students in CS, AI, or Data Science',
+  array['Python', 'PyTorch', 'NLP', 'SQL', 'Data Pipelines'],
+  null,
+  false,
+  true,
+  'entry',
+  array['ai', 'ml', 'research', 'multilingual']
+),
+(
+  'Global Open-Source Buildathon',
+  'Supabase Community',
+  'https://supabase.com',
+  'hackathon',
+  'remote',
+  'Remote (Global)',
+  '$15,000 Prize Pool',
+  15000,
+  15000,
+  'USD',
+  '10 days',
+  timezone('utc', now()) + interval '16 days',
+  'Ship a production-ready web or mobile app powered by PostgreSQL, Auth, Storage, or Edge Functions. Judges reward clean engineering, thoughtful UX, and genuine utility.',
+  array[
+    'Publish an open-source repository with clear setup instructions',
+    'Deploy a live interactive demo using Postgres RLS best practices',
+    'Record a concise 2-minute walkthrough highlighting your architecture'
+  ],
+  array[
+    'Solo builders or teams up to 4 students',
+    'Fresh code built during the buildathon window'
+  ],
+  array['Cash prizes across 5 tracks', 'Developer swag kits', 'Community spotlight'],
+  'Open worldwide to students and indie builders',
+  array['PostgreSQL', 'Supabase', 'TypeScript', 'React', 'Edge Functions'],
+  'https://supabase.com',
+  false,
+  true,
+  'all',
+  array['hackathon', 'open-source', 'postgres', 'remote']
+),
+(
+  'Freelance Data Visualization Specialist',
+  'CivicLens India',
+  null,
+  'freelance',
+  'remote',
+  'Remote',
+  '₹28,000 Fixed',
+  28000,
+  28000,
+  'INR',
+  '3 weeks',
+  timezone('utc', now()) + interval '11 days',
+  'Turn cleaned public transit ridership CSV datasets into three crisp, interactive browser charts for an upcoming open-data policy report.',
+  array[
+    'Design clear, accessible chart layouts with responsive mobile behavior',
+    'Include downloadable SVG/CSV snapshots and source footnotes',
+    'Coordinate feedback rounds directly with the research editor'
+  ],
+  array[
+    'Experience with Recharts, D3, or Vega-Lite and React',
+    'Strong sense of editorial data storytelling and color restraint'
+  ],
+  array['50% upfront milestone', 'Byline credit on published report'],
+  'Students with portfolio examples of interactive charts',
+  array['D3.js', 'React', 'TypeScript', 'Data Visualization', 'CSV'],
+  null,
+  false,
+  true,
+  'entry',
+  array['freelance', 'dataviz', 'public-policy', 'charts']
+),
+(
+  'Mobile Engineering Intern (Flutter / Kotlin)',
+  'Swiggy Labs',
+  'https://careers.swiggy.com',
+  'internship',
+  'hybrid',
+  'Bengaluru, India',
+  '₹50,000 / month',
+  50000,
+  50000,
+  'INR',
+  '6 months',
+  timezone('utc', now()) + interval '24 days',
+  'Prototype fast, battery-friendly consumer mobile flows and internal rider operations tools using Kotlin and Flutter.',
+  array[
+    'Implement smooth offline-first screens and clean state management',
+    'Benchmark startup times and memory consumption on mid-tier Android hardware',
+    'Ship weekly internal test builds with QA and product leads'
+  ],
+  array[
+    'Familiarity with Kotlin, Jetpack Compose, or Flutter',
+    'Understanding of REST APIs, local caching, and Git workflows'
+  ],
+  array['PPO opportunity', 'MacBook loaner', 'Flexible team rituals'],
+  'Pre-final and final-year engineering students',
+  array['Kotlin', 'Flutter', 'Android', 'REST APIs', 'Git'],
+  null,
+  false,
+  true,
+  'entry',
+  array['mobile', 'android', 'consumer', 'internship']
+),
+(
+  'Junior Data Analyst',
+  'Atlassian',
+  'https://www.atlassian.com/company/careers',
+  'full_time',
+  'remote',
+  'Remote (India)',
+  '₹14–19 LPA',
+  1400000,
+  1900000,
+  'INR',
+  'Full-time',
+  timezone('utc', now()) + interval '35 days',
+  'Partner with growth and product teams to model activation funnels, evaluate feature rollouts, and communicate concise recommendations backed by SQL and experimentation.',
+  array[
+    'Write maintainable analytical SQL models across product telemetry tables',
+    'Design A/B experiment readouts and guard against sample bias',
+    'Present crisp weekly insights to engineering and PM stakeholders'
+  ],
+  array[
+    'Strong SQL proficiency and comfort with Python/pandas notebooks',
+    'Clear written communication and solid statistical intuition'
+  ],
+  array['Distributed-first culture', 'Annual home-office grant', 'Equity program'],
+  '2026 / 2027 graduates across engineering, economics, or stats',
+  array['SQL', 'Python', 'Statistics', 'Tableau', 'PostgreSQL'],
+  'https://www.atlassian.com/company/careers',
+  false,
+  true,
+  'junior',
+  array['analytics', 'sql', 'product', 'remote']
+),
+(
+  'Freelance Technical Writer (Developer Docs)',
+  'Meridian Cloud',
+  null,
+  'freelance',
+  'remote',
+  'Remote',
+  '₹6,000 / guide',
+  6000,
+  18000,
+  'INR',
+  'Ongoing (3 guides)',
+  timezone('utc', now()) + interval '20 days',
+  'Author concise, copy-paste-ready quickstart tutorials covering TypeScript webhooks, Postgres migrations, and API rate-limit handling.',
+  array[
+    'Test every code snippet end-to-end against our staging sandbox',
+    'Structure guides with clear prerequisites, steps, and troubleshooting',
+    'Iterate cleanly from engineering PR review comments'
+  ],
+  array[
+    'Prior technical blog posts, documentation PRs, or open-source READMEs',
+    'Working fluency in TypeScript and REST APIs'
+  ],
+  array['Flexible deadlines', 'Author attribution', 'Recurring monthly assignments'],
+  'CS/IT students who enjoy explaining engineering clearly',
+  array['Technical Writing', 'TypeScript', 'Markdown', 'REST APIs', 'Git'],
+  null,
+  false,
+  true,
+  'entry',
+  array['freelance', 'writing', 'docs', 'developer-experience']
+)
+on conflict do nothing;

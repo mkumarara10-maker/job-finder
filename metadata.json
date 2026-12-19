@@ -1,0 +1,6 @@
+{
+  "name": "VITGETJOB",
+  "description": "A modern, minimal student career platform to discover internships, full-time roles, freelance opportunities, and hackathons, powered by Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
